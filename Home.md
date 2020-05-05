@@ -14,8 +14,10 @@ Create a file `/etc/NetworkManager/conf.d/00-do-not-randomize-mac.conf`
 
 with contents:
 
-`[device]`
-`wifi.scan-rand-mac-address=yes`
+```
+[device]
+wifi.scan-rand-mac-address=yes`
+```
 
 Then restart NetworkManager with:
 
