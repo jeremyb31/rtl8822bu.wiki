@@ -16,7 +16,7 @@ with contents:
 
 ```
 [device]
-wifi.scan-rand-mac-address=yes`
+wifi.scan-rand-mac-address=yes
 ```
 
 Then restart NetworkManager with:
